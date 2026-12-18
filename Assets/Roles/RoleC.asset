@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a33e9e92388bb614ca55f3807d726a0a, type: 3}
   m_Name: RoleC
   m_EditorClassIdentifier: Assembly-CSharp::Role
-  m_RoleName: Default
-  m_Color: {r: 1, g: 0, b: 1, a: 1}
-  m_IsHidden: 0
+  m_RoleName: Aria
+  m_Color: {r: 0.14048594, g: 0.38679248, b: 0.23816656, a: 1}
+  m_IsMan: 0
+  m_Icon: {fileID: -5985995672567216281, guid: 416bee78617b0c04c9d75bc86283f669, type: 3}

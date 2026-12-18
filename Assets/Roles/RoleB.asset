@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a33e9e92388bb614ca55f3807d726a0a, type: 3}
   m_Name: RoleB
   m_EditorClassIdentifier: Assembly-CSharp::Role
-  m_RoleName: Default
-  m_Color: {r: 1, g: 0, b: 1, a: 1}
-  m_IsHidden: 0
+  m_RoleName: Vespera
+  m_Color: {r: 0.6226415, g: 0.10789105, b: 0.06167675, a: 1}
+  m_IsMan: 0
+  m_Icon: {fileID: -2481608741501313407, guid: 9c993a4f004fc2546a977ff6d130477b, type: 3}
