@@ -7,7 +7,8 @@ public class Role : ScriptableObject
 {
     public string m_RoleName = "Default";
     public Color m_Color = Color.magenta;
-    public bool m_IsHidden = false;
+    public bool m_IsMan = false;
+    public Sprite m_Icon;
 
 
 
